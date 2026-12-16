@@ -71,6 +71,7 @@ function renderUser(user) {
   );
 
   const deleteButton = document.createElement('button');
+  deleteButton.dataset.testid = 'delete-entity';
   deleteButton.textContent = 'Удалить пользователя';
   deleteButton.onclick = (event) => removeUserAction(event, user);
   card.append(name, id, friendsHeader, friends, addFriendForm, deleteButton);
